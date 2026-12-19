@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/adirai30/adirai30/main/light.svg" alt="Aditya Rai profile banner" width="100%"/>
+  <img src="https://raw.githubusercontent.com/adirai30/adirai30/main/lighit.svg" alt="Aditya Rai profile banner" width="100%"/>
 </p>
 import numpy as np
 from PIL import Image, ImageFilter, ImageEnhance
